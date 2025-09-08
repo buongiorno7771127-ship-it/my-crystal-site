@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>水まんじゅう "クリスタル" CRYSTAL - 株式会社岩崎</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&family=Noto+Serif+JP:wght@400;700&family=Shippori+Mincho&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+
+    <header class="hero">
+        <nav class="main-nav">
+            <a href="index.html" class="logo" data-lang-key="nav_home">クリスタル</a>
+            <div class="nav-right">
+                <ul>
+                    <li><a href="#menu" data-lang-key="nav_flavors">フレーバー</a></li>
+                    <li><a href="news.html" data-lang-key="nav_news">お知らせ</a></li>
+                    <li><a href="contact.html" data-lang-key="nav_contact">お問い合わせ</a></li>
+                </ul>
+                <div class="language-switcher">
+                    <button onclick="changeLanguage('ja')">日本語</button>
+                    <button onclick="changeLanguage('en')">English</button>
+                    <button onclick="changeLanguage('zh')">中文</button>
+                </div>
+            </div>
+        </nav>
+        <div class="hero-content">
+            <h1 data-lang-key="hero_title">水まんじゅう "クリスタル"</h1>
+            <p data-lang-key="hero_subtitle">まるで宝石の輝き。越後の名水が育んだ、12のフレーバー。</p>
+            <a href="#menu" class="cta-button" data-lang-key="hero_button">フレーバーを見る</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="container" data-aos="fade-up">
+            <h2 data-lang-key="about_title">水が奏でる、透明なシンフォニー</h2>
+            <p data-lang-key="about_text">
+                新潟・長岡の豊かな自然に磨かれた清らかな水と、厳選された素材が出会いました。<br>
+                神秘的な宝石をモチーフにした「クリスタル」は、見た目の美しさと、心ときめく12種類の味わいが織りなす、新感覚の水まんじゅうです。
+            </p>
+        </section>
+
+        <section id="features" class="container" data-aos="fade-up">
+            <h2 data-lang-key="features_title">私たちのこだわり</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <img src="images/IMG_1677.jpg" alt="越後の清らかな水">
+                    <h3 data-lang-key="feature1_title">越後の清らかな水</h3>
+                    <p data-lang-key="feature1_text">豊かな自然に恵まれた越後平野。その大地が育んだ清らかな水が、水まんじゅうの透明感と繊細な味わいを引き出します。</p>
+                </div>
+                <div class="feature-card">
+                    <img src="images/IMG_1672.jpg" alt="熟練の職人技">
+                    <h3 data-lang-key="feature_craftsmanship_title">熟練の職人技とまごころ</h3>
+                    <p data-lang-key="feature_craftsmanship_text">熟練の職人が、一つひとつまごころを込めて丁寧に包み上げています。伝統の技と、現代の味覚に合わせた商品開発で、最高の水まんじゅうをお届けします。</p>
+                </div>
+                <div class="feature-card">
+                    <img src="images/IMG_1676.jpg" alt="安心・安全と美味しさを追求した瞬間凍結">
+                    <h3 data-lang-key="feature_safety_freezing_title">安心・安全と美味しさを追求した瞬間凍結</h3>
+                    <p data-lang-key="feature_safety_freezing_text">安心してお召し上がりいただくための徹底した衛生管理と、作りたての美味しさを閉じ込める独自の瞬間凍結技術。お客様には、いつでも最高の品質と鮮度をお届けします。</p>
+                </div>
+                <div class="feature-card">
+                    <img src="images/IMG_1670.jpg" alt="12の輝くフレーバー">
+                    <h3 data-lang-key="feature2_title">12の輝くフレーバー</h3>
+                    <p data-lang-key="feature2_text">定番のこし餡から、フルーツやクリームまで。宝石を選ぶように、お好みの味を見つける楽しみをお届けします。</p>
+                </div>
+                <div class="feature-card">
+                    <img src="images/IMG_1671.jpg" alt="企業理念">
+                    <h3 data-lang-key="feature_corporate_philosophy_title">文化が息づくこの街で</h3>
+                    <p data-lang-key="feature_corporate_philosophy_text">これからも変わらず、安心安全の商品をお届けします。長年培ってきた信頼と技術で、地域社会と共に歩み、未来へと続く価値を創造し続けます。</p>
+                </div>
+            </div>
+                
+        </section>
+
+        <section id="menu" class="container" data-aos="fade-up">
+            <h2 data-lang-key="menu_title">12のフレーバー</h2>
+
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">すべて</button>
+                <button class="filter-btn" data-filter="fruit">フルーツ</button>
+                <button class="filter-btn" data-filter="japanese">和風</button>
+                <button class="filter-btn" data-filter="cream">クリーム</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Item 1: Ichigo Milk -->
+                <div class="menu-item" data-category="fruit">
+                    <img src="images/いちごみるく.jpg" alt="いちごみるく">
+                    <div class="menu-item-content">
+                        <h3 data-lang-key="flavor_ichigomilk_title">いちごみるく</h3>
+                        <p data-lang-key="flavor_ichigomilk_text">苺餡にコンデンスミルクを入れました。</p>
+                        <p class="price" data-lang-key="menu1_price">1個 350円</p>
+                    </div>
+                </div>
+                <!-- Item 2: Mango -->
+                <div class="menu-item" data-category="fruit">
+                    <img src="images/マンゴー.jpg" alt="マンゴー">
+                    <div class="menu-item-content">
+                        <h3 data-lang-key="flavor_mango_title">マンゴー</h3>
+                        <p data-lang-key="flavor_mango_text">マンゴー餡に生クリームを入れました。</p>
+                        <p class="price" data-lang-key="menu2_price">1個 350円</p>
+                    </div>
+                </div>
+                <!-- Item 3: Matcha -->
+                <div class="menu-item" data-category="japanese">
+                    <img src="images/抹茶.jpg" alt="抹茶">
+                    <div class="menu-item-content">
+                        <h3 data-lang-key="flavor_matcha_title">抹茶</h3>
+                        <p data-lang-key="flavor_matcha_text">北海道産の風味豊かな白あんに、良質な宇治抹茶をタップリと使った抹茶あんです。</p>
+                        <p class="price" data-lang-key="menu3_price">1個 350円</p>
+                    </div>
+                </div>
+                <!-- Item 4: Koshian (Japanese) -->
+                <div class="menu-item" data-category="japanese">
+                    <img src="images/こしあん.jpg" alt="こしあん">
+                    <div class="menu-item-content">
+                        <h3 data-lang-key="flavor_koshian_title">こしあん</h3>
+                        <p data-lang-key="flavor_koshian_text">北海道産小豆を使用したなめらかなこしあんの中に生クリームを入れました。</p>
+                        <p class="price">1個 320円</p>
+                    </div>
+                </div>
+                <!-- Item 5: Kuromitsu Kinako (Japanese) -->
+                <div class="menu-item" data-category="japanese">
+                    <img src="images/黒蜜きなこ.jpg" alt="黒蜜きなこ">
+                    <div class="menu-item-content">
+                        <h3 data-lang-key="flavor_kuromitsukinako_title">黒蜜きなこ</h3>
+                        <p data-lang-key="flavor_kuromitsukinako_text">和涼スイーツには欠かせない、黒蜜ときなこのハーモニー。</p>
+                        <p class="price">1個 350円</p>
+                    </div>
+                </div>
+                <!-- Item 6: Fuji Ringo Cream (Fruit) -->
+                <div class="menu-item" data-category="fruit">
+                    <img src="images/フジリンゴ.jpg" alt="ふじりんごクリーム">
+                    <div class="menu-item-content">
+                        <h3 data-lang-key="flavor_fujiringocream_title">ふじりんごクリーム</h3>
+                        <p data-lang-key="flavor_fujiringocream_text">ふじりんごのシャキシャキ果肉が入った、爽やかなクリームを入れました。</p>
+                        <p class="price">1個 380円</p>
+                    </div>
+                </div>
+                <!-- Item 7: Plum (Fruit) -->
+                <div class="menu-item" data-category="fruit">
+                    <img src="images/うめ.jpg" alt="プラム">
+                    <div class="menu-item-content">
+                        <h3 data-lang-key="flavor_plum_title">プラム</h3>
+                        <p data-lang-key="flavor_plum_text">梅餡の中に生クリームを入れました。</p>
+                        <p class="price">1個 350円</p>
+                    </div>
+                </div>
+                <!-- Item 8: Cafe au Lait (Cream) -->
+                <div class="menu-item" data-category="cream">
+                    <img src="images/カフェオレ.jpg" alt="カフェオレ">
+                    <div class="menu-item-content">
+                        <h3 data-lang-key="flavor_cafeaulait_title">カフェオレ</h3>
+                        <p data-lang-key="flavor_cafeaulait_text">コーヒー餡の中に生クリームを入れました。</p>
+                        <p class="price">1個 350円</p>
+                    </div>
+                </div>
+                <!-- Item 9: Blueberry (Fruit) -->
+                <div class="menu-item" data-category="fruit">
+                    <img src="images/ブルーベリー.jpg" alt="ブルーベリー">
+                    <div class="menu-item-content">
+                        <h3 data-lang-key="flavor_blueberry_title">ブルーベリー</h3>
+                        <p data-lang-key="flavor_blueberry_text">ブルーベリー餡の中に生クリームを入れました。</p>
+                        <p class="price">1個 380円</p>
+                    </div>
+                </div>
+                <!-- Item 10: Beni Imo (Japanese) -->
+                <div class="menu-item" data-category="japanese">
+                    <img src="images/紅いも.jpg" alt="紅いも">
+                    <div class="menu-item-content">
+                        <h3 data-lang-key="flavor_benimo_title">紅いも</h3>
+                        <p data-lang-key="flavor_benimo_text">紫いも餡に生クリームを入れました。</p>
+                        <p class="price">1個 350円</p>
+                    </div>
+                </div>
+                <!-- Item 11: Mont Blanc (Cream) -->
+                <div class="menu-item" data-category="cream">
+                    <img src="images/くり.jpg" alt="モンブラン">
+                    <div class="menu-item-content">
+                        <h3 data-lang-key="flavor_montblanc_title">モンブラン</h3>
+                        <p data-lang-key="flavor_montblanc_text">マロン餡の中に生クリームを入れました。</p>
+                        <p class="price">1個 380円</p>
+                    </div>
+                </div>
+                <!-- Item 12: Soy Milk (Japanese) -->
+                <div class="menu-item" data-category="japanese">
+                    <img src="images/豆乳.jpg" alt="豆乳">
+                    <div class="menu-item-content">
+                        <h3 data-lang-key="flavor_soymilk_title">豆乳</h3>
+                        <p data-lang-key="flavor_soymilk_text">豆乳入りの生地に豆乳風味のフラワーペーストを入れました。</p>
+                        <p class="price">1個 320円</p>
+                    </div>
+                </div>
+            </div>
+             <div class="gift-set">
+                <h3 data-lang-key="gift_title">オンラインショップで全国へお届けします</h3>
+                <p data-lang-key="gift_text">お好きなフレーバーを選べるギフトセットもご用意。</p>
+                <a href="https://sasasado.jp" class="cta-button" data-lang-key="gift_button">オンラインショップへ</a>
+            </div>
+        </section>
+
+        <section id="contact" class="container" data-aos="fade-up">
+            <h2 data-lang-key="contact_title">店舗情報</h2>
+            <div class="contact-info">
+                <p><strong data-lang-key="contact_company">株式会社 岩崎</strong></p>
+                <p><span data-lang-key="contact_address_label">住所:</span> <a href="https://www.google.com/maps/search/%E3%80%92940-0877+%E6%96%B0%E6%BD%9F%E7%9C%8C%E9%95%B7%E5%B2%A1%E5%B8%82%E7%A8%B2%E4%BF%9D4%E4%B8%81%E7%9B%AE750%E7%95%AA%E5%9C%B010" target="_blank" data-lang-key="contact_address_value">〒940-0877 新潟県長岡市稲保4丁目750番地10</a></p>
+                <p><span data-lang-key="contact_phone_label">電話番号:</span> 0258-84-7863</p>
+                <p><span data-lang-key="contact_online_shop_label">オンラインショップ:</span> <span data-lang-key="contact_online_shop_value">24時間受付中</span></p>
+            </div>
+            
+        </section>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://x.com/sasasadoiwasaki" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com/sasasa_do/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/sasasadofrozen/" target="_blank"><i class="fab fa-facebook"></i></a>
+        </div>
+        <p>&copy; 2024 株式会社岩崎. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+      AOS.init();
+    </script>
+
+</body>
+</html>
